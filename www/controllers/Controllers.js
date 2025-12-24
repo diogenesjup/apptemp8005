@@ -12,27 +12,27 @@ class App {
         this.models  = new Models();
         this.helpers = new Helpers();
 
-        this.nomeApp         = "A ÁGUIA CHEGOU";
-        this.linkApp         = "https://aaguiachegou.com/";
+        this.nomeApp         = "APP TEMP 8005";
+        this.linkApp         = "https://servidorseguro.cloud/apptemp8005/";
         this.nomeMoeda       = "MOEDA";
         this.nomeMoedaPlural = "MOEDAS";
 
         if(ambiente=="HOMOLOGACAO"){
              
-            this.urlDom = "https://aaguiachegou.com/app/www/";
-            this.urlApi = "https://aaguiachegou.com/apiservicekeys/";
-            this.urlCdn = "https://aaguiachegou.com/cdn/";
+            this.urlDom = "https://servidorseguro.cloud/apptemp8005/app/www/";
+            this.urlApi = "https://servidorseguro.cloud/apptemp8005/apiservicekeys/";
+            this.urlCdn = "https://servidorseguro.cloud/apptemp8005/cdn/";
 
         }
         if(ambiente=="PRODUCAO"){
 
-            this.urlDom = "https://aaguiachegou.com/app/www/";
-            this.urlApi = "https://aaguiachegou.com/apiservicekeys/";
-            this.urlCdn = "https://aaguiachegou.com/cdn/";
+            this.urlDom = "https://servidorseguro.cloud/apptemp8005/app/www/";
+            this.urlApi = "https://servidorseguro.cloud/apptemp8005/apiservicekeys/";
+            this.urlCdn = "https://servidorseguro.cloud/apptemp8005/cdn/";
 
         }
 
-        this.urlApiPagto = "https://aaguiachegou.com/pay/";
+        this.urlApiPagto = "https://servidorseguro.cloud/apptemp8005/pay/";
 
         this.token = token;
         this.tokenSms = tokenSms;

@@ -143,9 +143,9 @@ header .logo{
 
 header .logo img{
   max-width: 100%;
-  height: auto;
-  width: 100px;
-  margin-top: -2px;
+    height: auto;
+    width: 186px;
+    margin-top: 11px;
 }
 
 header .menu-bar-toggle{

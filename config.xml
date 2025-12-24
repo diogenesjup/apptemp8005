@@ -3,19 +3,19 @@
 <!-- config.xml reference: https://build.phonegap.com/docs/config-xml -->
 <widget xmlns     = "http://www.w3.org/ns/widgets"
         xmlns:gap = "http://phonegap.com/ns/1.0"
-        id        = "com.fabricadeplugins.aaguiachegou"
+        id        = "com.fabricadeplugins.apptemp8005"
         version   = "1.0.0">
 
         <!-- LEMBRAR DE MUDAR O APP ID ANTES DE SUBIR O APP NAS LOJAS -->
 
-    <name>A Águia Chegou</name>
+    <name>App Temp 8005</name>
 
     <description>
-        A Águia Chegou - Contrate profissionais qualificados perto de você
+        App Temp 8005 - Contrate profissionais qualificados perto de você
     </description>
 
     <author href="https://fabricadeplugins.tec.br/" email="contato@fabricadeplugins.com.br">
-        A Águia Chegou
+        App Temp 8005
     </author>
  
     <!--<engine name="android" spec="^13.0.0" />-->

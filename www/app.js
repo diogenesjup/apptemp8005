@@ -1,5 +1,5 @@
 var app = new App(1, 
-				 "A AGUIA CHEGOU", 
+				 "App Temp 8005", 
 				 "1.0.0", 
 				 "HIBRIDO",
 				 "HOMOLOGACAO",
